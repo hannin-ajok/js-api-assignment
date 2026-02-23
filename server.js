@@ -3,7 +3,7 @@ const express = require("express");
 const connectDB = require("./config/db");
 const swaggerJsdoc = require("swagger-jsdoc");
 const swaggerUi = require("swagger-ui-express");
-
+  
 const procurementRoutes = require("./routes/procurementRoute");
 const salesRoutes = require("./routes/saleRoute");
 const userRoutes = require("./routes/userRoute");
